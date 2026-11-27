@@ -1,0 +1,422 @@
+[
+ {
+  "path": "THIRD_PARTY_LICENSES.md",
+  "bytes": 793,
+  "sha256": "119128527f72d3fd"
+ },
+ {
+  "path": "film/ch3_course_of_empire_720.bin",
+  "bytes": 6472084,
+  "sha256": "ffffb87f08c9e00a"
+ },
+ {
+  "path": "film/ch3_course_of_empire_hd.bin",
+  "bytes": 12717206,
+  "sha256": "14f48cbad6fb72b0"
+ },
+ {
+  "path": "stills/aurapph_bench_simulation.png",
+  "bytes": 1539008,
+  "sha256": "211deceda1a51528"
+ },
+ {
+  "path": "stills/cad_master_4k.png",
+  "bytes": 821289,
+  "sha256": "68b9cf369cdf7433"
+ },
+ {
+  "path": "stills/ch3_desolation_poster.webp",
+  "bytes": 217872,
+  "sha256": "a91c2aede8eedf77"
+ },
+ {
+  "path": "stills/ch3_desolation_thumb.webp",
+  "bytes": 20102,
+  "sha256": "192033ae0fe0c85b"
+ },
+ {
+  "path": "stills/dive_cad_frame0.webp",
+  "bytes": 106788,
+  "sha256": "0a1a9874b6980cce"
+ },
+ {
+  "path": "stills/dive_cad_source-1.jpg",
+  "bytes": 611518,
+  "sha256": "f347cf17fd898a21"
+ },
+ {
+  "path": "stills/dive_cad_source-1.png",
+  "bytes": 604317,
+  "sha256": "473c6837c9448535"
+ },
+ {
+  "path": "stills/plate_evenly_graph.png",
+  "bytes": 19904,
+  "sha256": "e140067852ad0e25"
+ },
+ {
+  "path": "stills/plate_phalanx_frame.png",
+  "bytes": 92288,
+  "sha256": "f6c33467d2413510"
+ },
+ {
+  "path": "stills/plate_vajra_frame.png",
+  "bytes": 75040,
+  "sha256": "07817a57549a1041"
+ },
+ {
+  "path": "stills/tex_blank_blueprint.webp",
+  "bytes": 30074,
+  "sha256": "5a12c74a0d16d0d2"
+ },
+ {
+  "path": "hall/textures/concrete_floor_diffuse_2k.jpg",
+  "bytes": 3310792,
+  "sha256": "b08a20dcb306d08e"
+ },
+ {
+  "path": "hall/textures/concrete_floor_normal_2k.jpg",
+  "bytes": 935810,
+  "sha256": "ce12d18f283f884f"
+ },
+ {
+  "path": "hall/textures/concrete_floor_roughness_2k.jpg",
+  "bytes": 1417673,
+  "sha256": "cb539b0f8fdc8c63"
+ },
+ {
+  "path": "hall/textures/concrete_wall_diffuse_2k.jpg",
+  "bytes": 2265804,
+  "sha256": "92a0b37c2f64630b"
+ },
+ {
+  "path": "hall/textures/concrete_wall_normal_2k.jpg",
+  "bytes": 589619,
+  "sha256": "74bd74e02c00565c"
+ },
+ {
+  "path": "hall/textures/concrete_wall_roughness_2k.jpg",
+  "bytes": 961406,
+  "sha256": "d58060aa195ffd5f"
+ },
+ {
+  "path": "hall/textures/paper_color_2k.jpg",
+  "bytes": 1413518,
+  "sha256": "1ec1da7815c3e53e"
+ },
+ {
+  "path": "hall/textures/paper_normal_2k.jpg",
+  "bytes": 4905427,
+  "sha256": "16484650ca330806"
+ },
+ {
+  "path": "hall/textures/steel_color_2k.jpg",
+  "bytes": 5012238,
+  "sha256": "9c0771c6baad01a3"
+ },
+ {
+  "path": "hall/textures/steel_normal_2k.jpg",
+  "bytes": 5565707,
+  "sha256": "c7900163b81b7996"
+ },
+ {
+  "path": "hall/textures/steel_roughness_2k.jpg",
+  "bytes": 2527741,
+  "sha256": "40275f9916233586"
+ },
+ {
+  "path": "hall/meshes/adjustable_wrench/adjustable_wrench.bin",
+  "bytes": 189556,
+  "sha256": "6a61050c0eb32f41"
+ },
+ {
+  "path": "hall/meshes/adjustable_wrench/adjustable_wrench_1k.gltf",
+  "bytes": 5659,
+  "sha256": "1fc7df249bd4aa5f"
+ },
+ {
+  "path": "hall/meshes/adjustable_wrench/adjustable_wrench_arm_1k.jpg",
+  "bytes": 872289,
+  "sha256": "0fe9de7c2fce5866"
+ },
+ {
+  "path": "hall/meshes/adjustable_wrench/adjustable_wrench_diff_1k.jpg",
+  "bytes": 783317,
+  "sha256": "d4725eb3c741e337"
+ },
+ {
+  "path": "hall/meshes/adjustable_wrench/adjustable_wrench_nor_gl_1k.jpg",
+  "bytes": 791361,
+  "sha256": "68eb00858eefe4d8"
+ },
+ {
+  "path": "hall/meshes/metal_toolbox/metal_toolbox.bin",
+  "bytes": 468892,
+  "sha256": "fe5551028e5b398c"
+ },
+ {
+  "path": "hall/meshes/metal_toolbox/metal_toolbox_1k.gltf",
+  "bytes": 10717,
+  "sha256": "9b8d240f1e41e831"
+ },
+ {
+  "path": "hall/meshes/metal_toolbox/metal_toolbox_arm_1k.jpg",
+  "bytes": 1033149,
+  "sha256": "97676b2324b105b7"
+ },
+ {
+  "path": "hall/meshes/metal_toolbox/metal_toolbox_diff_1k.jpg",
+  "bytes": 661804,
+  "sha256": "21e1d21880e49db3"
+ },
+ {
+  "path": "hall/meshes/metal_toolbox/metal_toolbox_nor_gl_1k.jpg",
+  "bytes": 572273,
+  "sha256": "7ba19a233bcfff9c"
+ },
+ {
+  "path": "hall/meshes/seadogs_compass/seadogs_compass.bin",
+  "bytes": 385520,
+  "sha256": "59089793269ffa10"
+ },
+ {
+  "path": "hall/meshes/seadogs_compass/seadogs_compass_1k.gltf",
+  "bytes": 6060,
+  "sha256": "eb43affaa88dcf40"
+ },
+ {
+  "path": "hall/meshes/seadogs_compass/seadogs_compass_arm_1k.jpg",
+  "bytes": 901867,
+  "sha256": "3a4dd86ffb9e3d3d"
+ },
+ {
+  "path": "hall/meshes/seadogs_compass/seadogs_compass_diff_1k.jpg",
+  "bytes": 727504,
+  "sha256": "f5bd77e551b00fcc"
+ },
+ {
+  "path": "hall/meshes/seadogs_compass/seadogs_compass_nor_gl_1k.jpg",
+  "bytes": 674750,
+  "sha256": "f5bdeb37f58d2967"
+ },
+ {
+  "path": "hall/env/studio_softbox_1k.hdr",
+  "bytes": 1589468,
+  "sha256": "45ecf08f0d6e3f11"
+ },
+ {
+  "path": "ui/cursor_crosshair.svg",
+  "bytes": 342,
+  "sha256": "381a5d14abb5f3ad"
+ },
+ {
+  "path": "ui/overlay_film_grain.webp",
+  "bytes": 104980,
+  "sha256": "5b8b42b750d00595"
+ },
+ {
+  "path": "ui/overlay_optical_reticle.svg",
+  "bytes": 465,
+  "sha256": "3c85d1ece95ed8b0"
+ },
+ {
+  "path": "ui/preloader_frame.svg",
+  "bytes": 350,
+  "sha256": "c4f2ee121a678770"
+ },
+ {
+  "path": "ui/sprite_dust.webp",
+  "bytes": 212,
+  "sha256": "222970132566bb7e"
+ },
+ {
+  "path": "ui/icons/external-link.svg",
+  "bytes": 416,
+  "sha256": "62b000e8bdff87ef"
+ },
+ {
+  "path": "ui/icons/layout-grid.svg",
+  "bytes": 498,
+  "sha256": "d552b61ea9ec6c85"
+ },
+ {
+  "path": "ui/icons/maximize-2.svg",
+  "bytes": 390,
+  "sha256": "ce402af11b5d97b8"
+ },
+ {
+  "path": "ui/icons/move-right.svg",
+  "bytes": 346,
+  "sha256": "f761a950e4c8be80"
+ },
+ {
+  "path": "ui/icons/rotate-ccw.svg",
+  "bytes": 378,
+  "sha256": "bae8d49d92dd3e5d"
+ },
+ {
+  "path": "ui/icons/volume-2.svg",
+  "bytes": 555,
+  "sha256": "7e3be25d8d4d9ce4"
+ },
+ {
+  "path": "ui/icons/volume-x.svg",
+  "bytes": 522,
+  "sha256": "4486bdbd4e351428"
+ },
+ {
+  "path": "ui/icons/x.svg",
+  "bytes": 332,
+  "sha256": "438bec62dcfb931c"
+ },
+ {
+  "path": "audio/amb_ch1_drafting.m4a",
+  "bytes": 515140,
+  "sha256": "9274d5b95a63c1bb"
+ },
+ {
+  "path": "audio/amb_ch2_bench.m4a",
+  "bytes": 489540,
+  "sha256": "d5eab8e99a244899"
+ },
+ {
+  "path": "audio/amb_ch3_handoff.m4a",
+  "bytes": 506123,
+  "sha256": "aa8c5571f98d4e3b"
+ },
+ {
+  "path": "audio/sfx_chapter_tick.m4a",
+  "bytes": 2805,
+  "sha256": "d3e379eec44bdba4"
+ },
+ {
+  "path": "audio/sfx_transition_slide.m4a",
+  "bytes": 5092,
+  "sha256": "dca0f15ccfb8df3a"
+ },
+ {
+  "path": "fonts/OFL-ibm-plex.txt",
+  "bytes": 4314,
+  "sha256": "18aabf190848725e"
+ },
+ {
+  "path": "fonts/ibm-plex-mono-400.woff2",
+  "bytes": 14812,
+  "sha256": "3c5a451f9ec27a35"
+ },
+ {
+  "path": "fonts/ibm-plex-mono-500.woff2",
+  "bytes": 14988,
+  "sha256": "756026ff72eb76fd"
+ },
+ {
+  "path": "fonts/ibm-plex-sans-400.woff2",
+  "bytes": 22588,
+  "sha256": "3b646991d30055a9"
+ },
+ {
+  "path": "fonts/ibm-plex-sans-600.woff2",
+  "bytes": 24252,
+  "sha256": "8960851d691c054e"
+ },
+ {
+  "path": "vendor/GLTFLoader.js",
+  "bytes": 117570,
+  "sha256": "131c0f78c01d1936"
+ },
+ {
+  "path": "vendor/HDRLoader.js",
+  "bytes": 12079,
+  "sha256": "0986b578f9acd14c"
+ },
+ {
+  "path": "vendor/RGBELoader.js",
+  "bytes": 268,
+  "sha256": "6c08f9c441040a61"
+ },
+ {
+  "path": "vendor/RoundedBoxGeometry.js",
+  "bytes": 6470,
+  "sha256": "c5feab96123858ed"
+ },
+ {
+  "path": "vendor/three.LICENSE.txt",
+  "bytes": 1081,
+  "sha256": "8b378ebe60e2fe50"
+ },
+ {
+  "path": "vendor/three.module.min.js",
+  "bytes": 742188,
+  "sha256": "fba62dfd6f0cdf58"
+ },
+ {
+  "path": "meta/favicon_512.png",
+  "bytes": 125864,
+  "sha256": "38bcf40f50b442c4"
+ },
+ {
+  "path": "meta/og_image.png",
+  "bytes": 158896,
+  "sha256": "c13ae212e03cd8cf"
+ },
+ {
+  "path": "source/SpecBalloon_AS9102_NEW02.xlsx",
+  "bytes": 15022,
+  "sha256": "504ce042eabe802e"
+ },
+ {
+  "path": "source/card_quad.json",
+  "bytes": 284,
+  "sha256": "87261d403f99b8d3"
+ },
+ {
+  "path": "source/gillnet_landing-1.png",
+  "bytes": 65563,
+  "sha256": "8df4742a484750b3"
+ },
+ {
+  "path": "source/master_grade.cube",
+  "bytes": 884828,
+  "sha256": "18fb78aa701f538c"
+ },
+ {
+  "path": "source/phalanx-demo.mp4",
+  "bytes": 3223298,
+  "sha256": "0ba17aa444f51f59"
+ },
+ {
+  "path": "source/specballoon-ballooned-composite.png",
+  "bytes": 464047,
+  "sha256": "e73a0a4758aeee5f"
+ },
+ {
+  "path": "source/specballoon_output.json",
+  "bytes": 465035,
+  "sha256": "6cef354d4e699ecc"
+ },
+ {
+  "path": "source/triveni_contours.json",
+  "bytes": 231,
+  "sha256": "fd4ba7a4fb9fbea0"
+ },
+ {
+  "path": "source/triveni_readout.json",
+  "bytes": 173,
+  "sha256": "853b6a9f0d1f9783"
+ },
+ {
+  "path": "source/triveni_stain_mask.png",
+  "bytes": 3491,
+  "sha256": "5accce92f2e813ca"
+ },
+ {
+  "path": "source/triveni_wb_normalized.png",
+  "bytes": 1539872,
+  "sha256": "87f482deb627ecfb"
+ },
+ {
+  "path": "source/vajra-demo.mp4",
+  "bytes": 4894320,
+  "sha256": "bcaa4c89eee16114"
+ }
+]
