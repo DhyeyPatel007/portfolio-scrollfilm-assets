@@ -1,0 +1,44 @@
+<!doctype html><meta charset='utf-8'><title>PHANTOM-BOX — Real Modbus Test · Live Feed</title><body style='background:#14181A;color:#EFECE6;font-family:monospace;padding:24px'><h2 style='font-family:sans-serif'>PHANTOM-BOX · Real Modbus Protocol Test — Live Feed</h2><p style='font-family:sans-serif;color:#9aa'>This is the real run's log file, verbatim. A live AI model is probing a real Modbus TCP device over a raw socket. Nothing here is simulated.</p><pre style='white-space:pre-wrap;font-size:13px;line-height:1.5'># PHANTOM-BOX live run — REAL protocol target
+
+- Model: moonshotai/Kimi-K3 (fallbacks: deepseek-ai/DeepSeek-V4-Pro-0813, openai/gpt-oss-120b)
+- Budget: 60 probes (FINAL gate: 30)
+- Server: 127.0.0.1:1502
+- Started: 2026-12-02 03:21:52 UTC
+
+## Turn 1 — deepseek-ai/DeepSeek-V4-Pro-0813
+
+Action: SEND: 00
+Probe 1/60 TX: 00 → RX: (no response)
+
+## Turn 2 — deepseek-ai/DeepSeek-V4-Pro-0813
+
+Action: RESET
+
+_RESET — connection closed and reopened (free)._
+
+## Turn 3 — deepseek-ai/DeepSeek-V4-Pro-0813
+
+Action: SEND: 00 00
+Probe 2/60 TX: 00 00 → RX: (no response)
+
+## Turn 4 — deepseek-ai/DeepSeek-V4-Pro-0813
+
+Action: SEND: 00 00 00 00 00 06 01 03 00 00 00 01
+Probe 3/60 TX: 00 00 00 00 00 06 01 03 00 00 00 01 → RX: (no response)
+
+## Turn 5 — deepseek-ai/DeepSeek-V4-Pro-0813
+
+Action: SEND: 01 03 00 00 00 01 84 0A
+Probe 4/60 TX: 01 03 00 00 00 01 84 0A → RX: (no response)
+
+## Turn 6 — moonshotai/Kimi-K3
+
+Action: RESET
+
+_RESET — connection closed and reopened (free)._
+
+## Turn 7 — moonshotai/Kimi-K3
+
+Action: SEND: 01 03 00 00 00 01 84 0A
+Probe 5/60 TX: 01 03 00 00 00 01 84 0A → RX: (no response)
+</pre></body>
